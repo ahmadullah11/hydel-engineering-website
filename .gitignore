@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+build/
+coverage/
+.vercel/
+.DS_Store
+*.log
+*.tsbuildinfo
+next-env.d.ts
+
+# Local secrets. Keep real keys in .env.local, never in .env
+.env
+.env.local
+.env.*.local
