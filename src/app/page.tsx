@@ -5,7 +5,7 @@ import { ProjectCard } from "@/components/projects/project-card";
 import { AccentLine } from "@/components/ui/accent-line";
 import { ButtonLink } from "@/components/ui/button-link";
 import { CtaBanner } from "@/components/ui/cta-banner";
-import { DiamondCluster } from "@/components/ui/diamond-cluster";
+import { SquareCollage } from "@/components/ui/square-collage";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { WaveLines } from "@/components/ui/wave-lines";
@@ -82,7 +82,7 @@ export default function HomePage() {
       <section aria-labelledby="intro-heading" className="overflow-hidden bg-mist pt-16 pb-28 lg:pt-24 lg:pb-36">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20">
           <Reveal>
-            <DiamondCluster main="bridge" top="survey" bottom="treatmentPlant" />
+            <SquareCollage main="bridge" top="survey" bottom="treatmentPlant" />
           </Reveal>
           <div>
             <SectionHeading id="intro-heading" title="An engineering consultancy based in Peshawar">
