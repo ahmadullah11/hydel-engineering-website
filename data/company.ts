@@ -35,7 +35,7 @@ export const navLinks = [
 
 export const hero = {
   heading: "Climate-Resilient Engineering for Water, Energy and Infrastructure",
-  subheading: "Engineering consultancy services from Peshawar, Pakistan, since 2012",
+  subheading: "Engineering consultancy services since 2012",
 };
 
 export type FocusArea = {
