@@ -20,7 +20,7 @@ import { pageMetadata } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "About",
   description:
-    "Hydel Engineering Co. is a Peshawar consultancy working since 2012 in water supply, sanitation, drainage, hydropower and climate change studies.",
+    "Hydel Engineering Co. is a Peshawar consultancy working since 2011 in water supply, sanitation, drainage, hydropower and climate change studies.",
   path: "/about",
 });
 
@@ -29,7 +29,7 @@ export default function AboutPage() {
     <>
       <PageHeader
         title="About Hydel Engineering Co."
-        intro="A Peshawar consultancy for water, hydropower, infrastructure and climate change studies, working since 2012."
+        intro="A Peshawar consultancy for water, hydropower, infrastructure and climate change studies, working since 2011."
         image="riverValley"
         phase={0.6}
       />

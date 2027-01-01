@@ -5,9 +5,9 @@ export const company = {
   name: "Hydel Engineering Co.",
   shortName: "HEC",
   logoText: "HEC – Hydel Engineering Co.",
-  foundedYear: 2012,
+  foundedYear: 2011,
   description:
-    "An engineering consultancy in Peshawar, Pakistan, working since 2012 in water, hydropower, infrastructure and climate change studies.",
+    "An engineering consultancy in Peshawar, Pakistan, working since 2011 in water, hydropower, infrastructure and climate change studies.",
   address: {
     street: "House No. 105, Sector H-3, Phase 2, Hayatabad",
     city: "Peshawar",
@@ -35,7 +35,7 @@ export const navLinks = [
 
 export const hero = {
   heading: "Climate-Resilient Engineering for Water, Energy and Infrastructure",
-  subheading: "Engineering consultancy services since 2012",
+  subheading: "Engineering consultancy services since 2011",
 };
 
 export type FocusArea = {
@@ -79,7 +79,7 @@ export const focusAreas: FocusArea[] = [
 ];
 
 export const stats = [
-  { value: "2012", prefix: "Since", label: "Working from Peshawar" },
+  { value: "2011", prefix: "Since", label: "Working from Peshawar" },
   { value: "30+", label: "Listed projects" },
   { value: "8", label: "Key experts" },
 ];
@@ -103,7 +103,7 @@ export const clients = [
 ];
 
 export const introduction = {
-  lead: "Hydel Engineering Co., headquartered in Peshawar, is a consultancy firm working since 2012 in water supply, sanitation and drainage design using modern tools and software.",
+  lead: "Hydel Engineering Co., headquartered in Peshawar, is a consultancy firm working since 2011 in water supply, sanitation and drainage design using modern tools and software.",
   body: [
     "Our work also covers climate change studies and climate-inclusive hydrological modelling, hydraulic analysis of major rivers and streams, hydrological studies, and mechanical design of hydraulic components for power stations and dams.",
     "The firm works with national and international consultants, public agencies and development authorities, and is committed to innovative, sustainable and climate-resilient infrastructure.",
