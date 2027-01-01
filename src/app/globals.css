@@ -64,11 +64,7 @@
   }
 }
 
-/* Diagonal and diamond image frames */
-@utility clip-diamond {
-  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
-}
-
+/* Diagonal image frames */
 @utility clip-slash {
   clip-path: polygon(14% 0, 100% 0, 86% 100%, 0 100%);
 }

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Organogram } from "@/components/about/organogram";
 import { CtaBanner } from "@/components/ui/cta-banner";
-import { DiamondCluster } from "@/components/ui/diamond-cluster";
+import { SquareCollage } from "@/components/ui/square-collage";
 import { PageHeader } from "@/components/ui/page-header";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
@@ -39,7 +39,7 @@ export default function AboutPage() {
             ))}
           </div>
           <Reveal>
-            <DiamondCluster main="treatmentPlant" top="engineeringPlans" bottom="riverBridge" />
+            <SquareCollage main="treatmentPlant" top="engineeringPlans" bottom="riverBridge" />
           </Reveal>
         </div>
       </section>
