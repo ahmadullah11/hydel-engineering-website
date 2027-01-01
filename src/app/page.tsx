@@ -104,8 +104,8 @@ export default function HomePage() {
         <WaveLines className="inset-0 size-full text-sky/35" phase={1.8} />
         <dl className="relative mx-auto grid max-w-7xl gap-10 px-5 py-[calc(4vw+3.5rem)] sm:grid-cols-3 sm:px-8">
           {stats.map((stat) => (
-            <div key={stat.label} className="flex flex-col-reverse border-l-2 border-sky pl-6">
-              <dt className="mt-1 text-lg text-white/85">{stat.label}</dt>
+            <div key={stat.label || stat.value} className="flex flex-col-reverse border-l-2 border-sky pl-6">
+              {stat.label ? <dt className="mt-1 text-lg text-white/85">{stat.label}</dt> : null}
               <dd className="font-display text-5xl leading-none font-bold tracking-tight lg:text-6xl">
                 {stat.prefix ? <span className="mr-2 text-2xl font-semibold lg:text-3xl">{stat.prefix}</span> : null}
                 {stat.value}

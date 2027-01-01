@@ -6,14 +6,7 @@ import { PageHeader } from "@/components/ui/page-header";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { WaveLines } from "@/components/ui/wave-lines";
-import {
-  climateChange,
-  equipment,
-  hydropower,
-  introduction,
-  registrations,
-  urbanPortfolio,
-} from "@/data/company";
+import { climateChange, hydropower, introduction, registrations, urbanPortfolio } from "@/data/company";
 import { images } from "@/data/images";
 import { pageMetadata } from "@/lib/site";
 
@@ -127,52 +120,25 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-7xl gap-16 px-5 py-16 sm:px-8 lg:grid-cols-[1.25fr_1fr] lg:gap-20 lg:py-24">
-        <div>
-          <SectionHeading id="equipment" title="Equipment and safety resources" />
-          <table aria-labelledby="equipment" className="mt-10 w-full text-left">
-            <thead>
-              <tr className="bg-navy text-white">
-                <th scope="col" className="px-5 py-3 font-semibold">
-                  Item
-                </th>
-                <th scope="col" className="px-5 py-3 text-right font-semibold">
-                  Quantity
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {equipment.map((row) => (
-                <tr key={row.item} className="border-b border-line even:bg-mist">
-                  <th scope="row" className="px-5 py-3 font-normal">
-                    {row.item}
-                  </th>
-                  <td className="px-5 py-3 text-right font-semibold text-navy tabular-nums">{row.quantity}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <div>
-          <SectionHeading title="Registrations" />
-          <ul className="mt-10 grid max-w-md gap-4">
-            {registrations.map((registration) => (
-              <li
-                key={registration.name}
-                className="flex h-28 items-center justify-center border border-line bg-white px-6 py-4"
-              >
-                <Image
-                  src={registration.logo}
-                  alt={`${registration.name} – ${registration.fullName}`}
-                  width={registration.width}
-                  height={registration.height}
-                  sizes="(min-width: 1024px) 24rem, 90vw"
-                  className="max-h-16 w-auto max-w-full object-contain"
-                />
-              </li>
-            ))}
-          </ul>
-        </div>
+      <section aria-labelledby="registrations" className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-24">
+        <SectionHeading id="registrations" title="Registrations" />
+        <ul className="mt-10 grid max-w-md gap-4">
+          {registrations.map((registration) => (
+            <li
+              key={registration.name}
+              className="flex h-28 items-center justify-center border border-line bg-white px-6 py-4"
+            >
+              <Image
+                src={registration.logo}
+                alt={`${registration.name} – ${registration.fullName}`}
+                width={registration.width}
+                height={registration.height}
+                sizes="(min-width: 1024px) 24rem, 90vw"
+                className="max-h-16 w-auto max-w-full object-contain"
+              />
+            </li>
+          ))}
+        </ul>
       </section>
 
       <CtaBanner />

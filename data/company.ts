@@ -45,7 +45,7 @@ export const navLinks = [
 
 export const hero = {
   heading: "Climate-Resilient Engineering for Water, Energy and Infrastructure",
-  subheading: "Engineering consultancy services since 2011",
+  subheading: "Engineering consultancy services",
 };
 
 export type FocusArea = {
@@ -98,7 +98,7 @@ export const focusAreas: FocusArea[] = [
 ];
 
 export const stats = [
-  { value: "2011", prefix: "Since", label: "Working from Peshawar" },
+  { value: "2011", prefix: "Since", label: "" },
   { value: "30+", label: "Delivered projects" },
   { value: "8", label: "Key experts" },
 ];
@@ -189,17 +189,6 @@ export const organogram: { head: string; branches: OrgBranch[] } = {
     },
   ],
 };
-
-export const equipment = [
-  { item: "Hyundai Pickup", quantity: 1 },
-  { item: "Suzuki Pickup", quantity: 1 },
-  { item: "Motor Cars", quantity: 3 },
-  { item: "Safety boots", quantity: 12 },
-  { item: "Work/nitrile gloves", quantity: 12 },
-  { item: "Face masks", quantity: 50 },
-  { item: "Safety helmets", quantity: 12 },
-  { item: "Reflective vests", quantity: 12 },
-];
 
 export const registrations = [
   {

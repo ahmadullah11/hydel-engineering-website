@@ -41,7 +41,7 @@ export const services: Service[] = [
   },
   {
     slug: "treatment-plants",
-    title: "Water & Wastewater Treatment Plants",
+    title: "Drinking Water & Wastewater Treatment Plants",
     description:
       "Conventional and advanced treatment tailored to local needs, regulations and environment.",
     icon: Factory,
