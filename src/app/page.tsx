@@ -57,7 +57,7 @@ export default function HomePage() {
       </section>
 
       <section aria-labelledby="focus-heading" className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-24">
-        <SectionHeading id="focus-heading" title="Five focus areas" />
+        <SectionHeading id="focus-heading" title="Core Speciality" />
         <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
           {focusAreas.map((area, index) => (
             <li key={area.title} className={index === focusAreas.length - 1 ? "sm:col-span-2 lg:col-span-1" : ""}>
