@@ -2,17 +2,17 @@ import Image from "next/image";
 import { company } from "@/data/company";
 import { publicFileExists } from "@/lib/public-file";
 
-/** Shows /public/images/logo.png, or the company name as text while that file is missing. */
+/** Shows the transparent, light-coloured logo on dark backgrounds, or the company name as text while it is missing. */
 export function Logo() {
-  if (publicFileExists("images/logo.png")) {
+  if (publicFileExists("images/logo-light.png")) {
     return (
-      <span className="relative block h-12 w-36 rounded-[3px] bg-white">
+      <span className="relative block h-14 w-20">
         <Image
-          src="/images/logo.png"
+          src="/images/logo-light.png"
           alt={company.logoText}
           fill
-          sizes="144px"
-          className="object-contain p-1.5"
+          sizes="80px"
+          className="object-contain object-left"
         />
       </span>
     );

@@ -13,7 +13,7 @@ const tones = ["bg-navy", "bg-blue", "bg-green"];
 
 function Portrait({ member, tone, className }: { member: TeamCardMember; tone: string; className: string }) {
   return (
-    <div className={`relative grid shrink-0 place-items-center overflow-hidden ${member.photo ? "rounded-full" : "clip-diamond"} ${tone} ${className}`}>
+    <div className={`relative grid shrink-0 place-items-center overflow-hidden rounded-full ${tone} ${className}`}>
       {member.photo ? (
         <Image src={member.photo} alt="" fill sizes="12rem" className="object-cover object-top" />
       ) : (

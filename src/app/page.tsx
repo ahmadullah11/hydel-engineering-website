@@ -9,9 +9,9 @@ import { DiamondCluster } from "@/components/ui/diamond-cluster";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { WaveLines } from "@/components/ui/wave-lines";
-import { company, focusAreas, hero, introduction, stats } from "@/data/company";
+import { clients, company, focusAreas, hero, introduction, stats } from "@/data/company";
 import { images } from "@/data/images";
-import { projectPhotosArePlaceholders, recentProjects } from "@/data/projects";
+import { recentProjects } from "@/data/projects";
 import { services } from "@/data/services";
 import { pageMetadata } from "@/lib/site";
 
@@ -31,6 +31,7 @@ export default function HomePage() {
           fill
           preload
           sizes="100vw"
+          quality={90}
           className="-z-20 object-cover object-[60%_50%]"
         />
         <div
@@ -57,19 +58,37 @@ export default function HomePage() {
 
       <section aria-labelledby="focus-heading" className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-24">
         <SectionHeading id="focus-heading" title="Five focus areas" />
-        <ul className="mt-12 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-5">
+        <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
           {focusAreas.map((area, index) => (
-            <li key={area.title}>
+            <li key={area.title} className={index === focusAreas.length - 1 ? "sm:col-span-2 lg:col-span-1" : ""}>
               <Reveal delay={index * 0.06} className="h-full">
-                <Link href={area.href} className="group flex h-full gap-5 lg:flex-col">
-                  <span className="clip-diamond grid size-20 shrink-0 place-items-center bg-navy text-white transition-colors duration-200 group-hover:bg-blue lg:size-24">
-                    <area.icon aria-hidden="true" className="size-7 lg:size-8" strokeWidth={1.6} />
-                  </span>
-                  <span>
-                    <span className="block font-display text-lg leading-snug font-semibold text-navy group-hover:text-blue">
-                      {area.title}
+                <Link
+                  href={area.href}
+                  className="group relative flex h-full flex-col overflow-hidden border border-line bg-white p-6 transition duration-200 hover:-translate-y-1 hover:border-sky hover:shadow-[0_18px_40px_-26px_rgb(10_31_68/0.55)]"
+                >
+                  <span
+                    aria-hidden="true"
+                    className="absolute inset-x-0 top-0 h-1 bg-[linear-gradient(90deg,var(--color-navy),var(--color-blue),var(--color-sky))]"
+                  />
+                  <span className="flex items-center justify-between gap-4">
+                    <span className="grid size-12 place-items-center rounded-[3px] bg-mist text-navy transition-colors duration-200 group-hover:bg-navy group-hover:text-white">
+                      <area.icon aria-hidden="true" className="size-6" strokeWidth={1.7} />
                     </span>
-                    <span className="mt-2 block">{area.summary}</span>
+                    <span aria-hidden="true" className="font-display text-xs font-bold tracking-[0.18em] text-ink/40">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+                  </span>
+                  <span className="mt-5 block font-display text-lg leading-snug font-semibold text-navy group-hover:text-blue">
+                    {area.title}
+                  </span>
+                  <span className="mt-2.5 block text-[0.95rem] leading-relaxed text-ink/85">{area.summary}</span>
+                  <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-blue">
+                    Explore
+                    <ArrowRight
+                      aria-hidden="true"
+                      className="size-4 transition-transform duration-200 group-hover:translate-x-1"
+                    />
+                    <span className="sr-only"> {area.title}</span>
                   </span>
                 </Link>
               </Reveal>
@@ -175,9 +194,25 @@ export default function HomePage() {
               </li>
             ))}
           </ul>
-          {projectPhotosArePlaceholders ? (
-            <p className="mt-6 text-sm">Photos are illustrative and do not show the listed projects.</p>
-          ) : null}
+        </div>
+      </section>
+
+      <section aria-labelledby="clients-heading" className="border-t border-line bg-white py-16 lg:py-24">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8">
+          <SectionHeading id="clients-heading" title="Clients and partners">
+            <p>Public agencies, development partners and leading consultancies we have worked with across Pakistan.</p>
+          </SectionHeading>
+          <ul className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+            {clients.map((client, index) => (
+              <li key={client}>
+                <Reveal delay={(index % 5) * 0.04} className="h-full">
+                  <span className="flex h-full min-h-20 items-center justify-center border border-line bg-mist px-4 py-4 text-center font-display text-[0.95rem] leading-snug font-semibold text-navy transition-colors duration-200 hover:border-sky hover:bg-white">
+                    {client}
+                  </span>
+                </Reveal>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

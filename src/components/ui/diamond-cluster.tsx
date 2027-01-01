@@ -5,7 +5,7 @@ function Diamond({ image, className, sizes }: { image: ImageKey; className: stri
   const photo = images[image];
   return (
     <div className={`clip-diamond absolute aspect-square ${className}`}>
-      <Image src={photo.src} alt={photo.alt} fill sizes={sizes} className="object-cover" />
+      <Image src={photo.src} alt={photo.alt} fill sizes={sizes} quality={90} className="object-cover" />
     </div>
   );
 }

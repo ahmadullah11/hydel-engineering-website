@@ -16,6 +16,7 @@ export function ProjectCard({ project, showImage = true }: { project: Project; s
             alt={photo.alt}
             fill
             sizes="(min-width: 1024px) 26rem, (min-width: 640px) 50vw, 100vw"
+            quality={90}
             className="object-cover transition-transform duration-500 group-hover:scale-105"
           />
         </div>

@@ -20,7 +20,7 @@ import { pageMetadata } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "About",
   description:
-    "Hydel Engineering Co. is a Peshawar consultancy working since 2011 in water supply, sanitation, drainage, hydropower and climate change studies.",
+    "Hydel Engineering Co. is a Peshawar consultancy working since 2012 in water supply, sanitation, drainage, hydropower and climate change studies.",
   path: "/about",
 });
 
@@ -29,7 +29,7 @@ export default function AboutPage() {
     <>
       <PageHeader
         title="About Hydel Engineering Co."
-        intro="A Peshawar consultancy for water, hydropower, infrastructure and climate change studies, working since 2011."
+        intro="A Peshawar consultancy for water, hydropower, infrastructure and climate change studies, working since 2012."
         image="riverValley"
         phase={0.6}
       />
@@ -155,12 +155,20 @@ export default function AboutPage() {
         </div>
         <div>
           <SectionHeading title="Registrations" />
-          <ul className="mt-10 grid max-w-md grid-cols-3 gap-2">
-            {registrations.map((name) => (
-              <li key={name} className="clip-diamond grid aspect-square place-items-center bg-green">
-                <span className="clip-diamond grid size-[calc(100%-6px)] place-items-center bg-white">
-                  <span className="font-display font-bold text-green sm:text-xl">{name}</span>
-                </span>
+          <ul className="mt-10 grid max-w-md gap-4">
+            {registrations.map((registration) => (
+              <li
+                key={registration.name}
+                className="flex h-28 items-center justify-center border border-line bg-white px-6 py-4"
+              >
+                <Image
+                  src={registration.logo}
+                  alt={`${registration.name} – ${registration.fullName}`}
+                  width={registration.width}
+                  height={registration.height}
+                  sizes="(min-width: 1024px) 24rem, 90vw"
+                  className="max-h-16 w-auto max-w-full object-contain"
+                />
               </li>
             ))}
           </ul>
