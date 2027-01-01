@@ -2,16 +2,16 @@ import Image from "next/image";
 import { company } from "@/data/company";
 import { publicFileExists } from "@/lib/public-file";
 
-/** Shows the transparent, light-coloured logo on dark backgrounds, or the company name as text while it is missing. */
+/** Shows the original coloured HEC logo, or the company name as text while it is missing. */
 export function Logo() {
-  if (publicFileExists("images/logo-light.png")) {
+  if (publicFileExists("images/logo.png")) {
     return (
-      <span className="relative block h-14 w-20">
+      <span className="relative block h-16 w-24">
         <Image
-          src="/images/logo-light.png"
+          src="/images/logo.png"
           alt={company.logoText}
           fill
-          sizes="80px"
+          sizes="96px"
           className="object-contain object-left"
         />
       </span>

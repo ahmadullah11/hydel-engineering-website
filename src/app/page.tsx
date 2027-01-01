@@ -85,7 +85,7 @@ export default function HomePage() {
             <SquareCollage main="bridge" top="survey" bottom="treatmentPlant" />
           </Reveal>
           <div>
-            <SectionHeading id="intro-heading" title="An engineering consultancy based in Peshawar">
+            <SectionHeading id="intro-heading" title="An engineering consultancy firm">
               <p>{introduction.lead}</p>
             </SectionHeading>
             <p className="mt-5 max-w-2xl">{introduction.body[1]}</p>
