@@ -99,7 +99,7 @@ export const focusAreas: FocusArea[] = [
 
 export const stats = [
   { value: "2011", prefix: "Since", label: "Working from Peshawar" },
-  { value: "30+", label: "Listed projects" },
+  { value: "30+", label: "Delivered projects" },
   { value: "8", label: "Key experts" },
 ];
 
