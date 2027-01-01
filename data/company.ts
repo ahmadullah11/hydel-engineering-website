@@ -1,4 +1,14 @@
-import { Building2, CloudSun, Droplets, Waves, Zap, type LucideIcon } from "lucide-react";
+import {
+  Building2,
+  CloudRain,
+  CloudSunRain,
+  Faucet,
+  Factory,
+  Recycle,
+  Route,
+  Waves,
+  type LucideIcon,
+} from "lucide-react";
 import type { ImageKey } from "./images";
 
 export const company = {
@@ -40,41 +50,50 @@ export const hero = {
 
 export type FocusArea = {
   title: string;
-  summary: string;
   href: string;
   icon: LucideIcon;
 };
 
 export const focusAreas: FocusArea[] = [
   {
-    title: "Water Resources",
-    summary: "Hydrology, flood management, river training and water resources planning.",
-    href: "/services#climate-hydrology",
+    title: "Water Supply Design",
+    href: "/services#water-supply-drainage",
+    icon: Faucet,
+  },
+  {
+    title: "Sewerage & Drainage Design",
+    href: "/services#water-supply-drainage",
     icon: Waves,
   },
   {
-    title: "Hydropower",
-    summary: "Planning, design, dry testing and rehabilitation of dams and hydel power plants.",
-    href: "/services#dams-hydropower",
-    icon: Zap,
+    title: "Drinking Water & Wastewater Treatment Plants",
+    href: "/services#treatment-plants",
+    icon: Factory,
   },
   {
-    title: "Water Supply & Sanitation",
-    summary: "Feasibility, detailed design and hydraulic modelling of urban and rural systems.",
-    href: "/services#water-supply-drainage",
-    icon: Droplets,
+    title: "Climate Inclusive Hydrological Modeling",
+    href: "/services#climate-hydrology",
+    icon: CloudSunRain,
   },
   {
-    title: "Infrastructure",
-    summary: "Roads, highways, housing schemes, townships and industrial estates.",
-    href: "/services#roads-highways",
+    title: "Nature based Solutions/ Rainwater Harvesting",
+    href: "/services#climate-hydrology",
+    icon: CloudRain,
+  },
+  {
+    title: "Town Planning",
+    href: "/services#master-planning",
     icon: Building2,
   },
   {
-    title: "Climate Change Assessment",
-    summary: "Climate projections, GCM modelling and climate-resilient engineering studies.",
-    href: "/services#climate-hydrology",
-    icon: CloudSun,
+    title: "Roads & Highways",
+    href: "/services#roads-highways",
+    icon: Route,
+  },
+  {
+    title: "Solid Waste Management",
+    href: "/services",
+    icon: Recycle,
   },
 ];
 
