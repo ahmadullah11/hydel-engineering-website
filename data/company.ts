@@ -45,7 +45,7 @@ export const navLinks = [
 
 export const hero = {
   heading: "Climate-Resilient Engineering for Water, Energy and Infrastructure",
-  subheading: "Engineering consultancy services",
+  subheading: "Engineering consultancy services since 2011",
 };
 
 export type FocusArea = {
